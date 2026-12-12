@@ -3,7 +3,7 @@
 # Bases are pinned by digest (dependabot bumps them); keep the tag's Rust in
 # step with rust-toolchain.toml.
 
-FROM lukemathwalker/cargo-chef:0.1.78-rust-1.100.0-slim-bookworm@sha256:c784743d0bc1411f21b2f942974f8845c0d94955ed4e6c702a561eb4dfc6fdf4 AS chef
+FROM lukemathwalker/cargo-chef:0.1.78-rust-1.100.1-slim-bookworm@sha256:2d369d25cfee2af64a8352d62e8f27aac046a10868046a507549cbc40ac5bf1d AS chef
 WORKDIR /app
 
 FROM chef AS planner
